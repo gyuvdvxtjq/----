@@ -1,5 +1,5 @@
 # Guardian 新闻情感分析 Pipeline
-## STAT  2630SEF 大数据小组项目
+## STAT 2630SEF 大数据小组项目
 
 ## 项目简介
 
